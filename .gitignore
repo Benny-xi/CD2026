@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual env / local env
+.venv/
+venv/
+env/
+
+# Experiment artifacts
+outputs/
+
+# Raw and processed datasets
+data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
